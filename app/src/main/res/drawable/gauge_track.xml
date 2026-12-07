@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gray 270 degree track. The ProgressBar uses max=360 and progress=270, so the ring stops at 270. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/progress">
+        <shape
+            android:innerRadiusRatio="2.23"
+            android:shape="ring"
+            android:thickness="12dp"
+            android:useLevel="true">
+            <solid android:color="@color/vn_line" />
+        </shape>
+    </item>
+</layer-list>

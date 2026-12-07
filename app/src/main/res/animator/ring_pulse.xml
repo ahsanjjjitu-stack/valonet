@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Start button pulse ring: grows slightly, fades in then out, loops forever (3.2s) -->
+<objectAnimator xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="3200"
+    android:interpolator="@android:anim/linear_interpolator"
+    android:repeatCount="-1">
+
+    <propertyValuesHolder
+        android:propertyName="scaleX"
+        android:valueType="floatType">
+        <keyframe android:fraction="0" android:value="0.94" />
+        <keyframe android:fraction="1" android:value="1.04" />
+    </propertyValuesHolder>
+
+    <propertyValuesHolder
+        android:propertyName="scaleY"
+        android:valueType="floatType">
+        <keyframe android:fraction="0" android:value="0.94" />
+        <keyframe android:fraction="1" android:value="1.04" />
+    </propertyValuesHolder>
+
+    <propertyValuesHolder
+        android:propertyName="alpha"
+        android:valueType="floatType">
+        <keyframe android:fraction="0" android:value="0" />
+        <keyframe android:fraction="0.3" android:value="1" />
+        <keyframe android:fraction="1" android:value="0" />
+    </propertyValuesHolder>
+</objectAnimator>

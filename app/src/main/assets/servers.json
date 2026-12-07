@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Tokyo, Japan",
+    "sponsor": "A573",
+    "pingUrl": "https://librespeed.a573.net/backend/empty.php",
+    "dlUrl": "https://librespeed.a573.net/backend/garbage.php",
+    "ulUrl": "https://librespeed.a573.net/backend/empty.php",
+    "ipUrl": "https://librespeed.a573.net/backend/getIP.php"
+  },
+  {
+    "id": 2,
+    "name": "Roma, Italy",
+    "sponsor": "Consortium GARR",
+    "pingUrl": "https://st-be-rm2.infra.garr.it/empty.php",
+    "dlUrl": "https://st-be-rm2.infra.garr.it/garbage.php",
+    "ulUrl": "https://st-be-rm2.infra.garr.it/empty.php",
+    "ipUrl": "https://st-be-rm2.infra.garr.it/getIP.php"
+  },
+  {
+    "id": 3,
+    "name": "Prague, Czech Republic (Turris)",
+    "sponsor": "Turris",
+    "pingUrl": "https://librespeed.turris.cz/empty.php",
+    "dlUrl": "https://librespeed.turris.cz/garbage.php",
+    "ulUrl": "https://librespeed.turris.cz/empty.php",
+    "ipUrl": "https://librespeed.turris.cz/getIP.php"
+  },
+  {
+    "id": 4,
+    "name": "Frankfurt, Germany",
+    "sponsor": "Clouvider",
+    "pingUrl": "https://fra.speedtest.clouvider.net/backend/empty.php",
+    "dlUrl": "https://fra.speedtest.clouvider.net/backend/garbage.php",
+    "ulUrl": "https://fra.speedtest.clouvider.net/backend/empty.php",
+    "ipUrl": "https://fra.speedtest.clouvider.net/backend/getIP.php"
+  },
+  {
+    "id": 5,
+    "name": "Prague, Czech Republic (CESNET)",
+    "sponsor": "CESNET",
+    "pingUrl": "https://speedtest.cesnet.cz/backend/empty.php",
+    "dlUrl": "https://speedtest.cesnet.cz/backend/garbage.php",
+    "ulUrl": "https://speedtest.cesnet.cz/backend/empty.php",
+    "ipUrl": "https://speedtest.cesnet.cz/backend/getIP.php"
+  },
+  {
+    "id": 6,
+    "name": "London, England",
+    "sponsor": "Clouvider",
+    "pingUrl": "https://lon.speedtest.clouvider.net/backend/empty.php",
+    "dlUrl": "https://lon.speedtest.clouvider.net/backend/garbage.php",
+    "ulUrl": "https://lon.speedtest.clouvider.net/backend/empty.php",
+    "ipUrl": "https://lon.speedtest.clouvider.net/backend/getIP.php"
+  },
+  {
+    "id": 7,
+    "name": "Denver, USA",
+    "sponsor": "Sharktech",
+    "pingUrl": "https://denspeed.sharktech.net/empty.php",
+    "dlUrl": "https://denspeed.sharktech.net/garbage.php",
+    "ulUrl": "https://denspeed.sharktech.net/empty.php",
+    "ipUrl": "https://denspeed.sharktech.net/getIP.php"
+  },
+  {
+    "id": 8,
+    "name": "New York, USA",
+    "sponsor": "Clouvider",
+    "pingUrl": "https://nyc.speedtest.clouvider.net/backend/empty.php",
+    "dlUrl": "https://nyc.speedtest.clouvider.net/backend/garbage.php",
+    "ulUrl": "https://nyc.speedtest.clouvider.net/backend/empty.php",
+    "ipUrl": "https://nyc.speedtest.clouvider.net/backend/getIP.php"
+  },
+  {
+    "id": 9,
+    "name": "Atlanta, USA",
+    "sponsor": "Clouvider",
+    "pingUrl": "https://atl.speedtest.clouvider.net/backend/empty.php",
+    "dlUrl": "https://atl.speedtest.clouvider.net/backend/garbage.php",
+    "ulUrl": "https://atl.speedtest.clouvider.net/backend/empty.php",
+    "ipUrl": "https://atl.speedtest.clouvider.net/backend/getIP.php"
+  },
+  {
+    "id": 10,
+    "name": "Amsterdam, Netherlands (Clouvider)",
+    "sponsor": "Clouvider",
+    "pingUrl": "https://ams.speedtest.clouvider.net/backend/empty.php",
+    "dlUrl": "https://ams.speedtest.clouvider.net/backend/garbage.php",
+    "ulUrl": "https://ams.speedtest.clouvider.net/backend/empty.php",
+    "ipUrl": "https://ams.speedtest.clouvider.net/backend/getIP.php"
+  },
+  {
+    "id": 11,
+    "name": "Las Vegas, USA",
+    "sponsor": "Sharktech",
+    "pingUrl": "https://lasspeed.sharktech.net/empty.php",
+    "dlUrl": "https://lasspeed.sharktech.net/garbage.php",
+    "ulUrl": "https://lasspeed.sharktech.net/empty.php",
+    "ipUrl": "https://lasspeed.sharktech.net/getIP.php"
+  },
+  {
+    "id": 12,
+    "name": "Los Angeles, USA (Sharktech)",
+    "sponsor": "Sharktech",
+    "pingUrl": "https://laxspeed.sharktech.net/empty.php",
+    "dlUrl": "https://laxspeed.sharktech.net/garbage.php",
+    "ulUrl": "https://laxspeed.sharktech.net/empty.php",
+    "ipUrl": "https://laxspeed.sharktech.net/getIP.php"
+  },
+  {
+    "id": 13,
+    "name": "Poznan, Poland",
+    "sponsor": "Kamil Szczepanski",
+    "pingUrl": "https://speedtest.kamilszczepanski.com/empty.php",
+    "dlUrl": "https://speedtest.kamilszczepanski.com/garbage.php",
+    "ulUrl": "https://speedtest.kamilszczepanski.com/empty.php",
+    "ipUrl": "https://speedtest.kamilszczepanski.com/getIP.php"
+  },
+  {
+    "id": 14,
+    "name": "Amsterdam, Netherlands (Sharktech)",
+    "sponsor": "Sharktech",
+    "pingUrl": "https://amsspeed.sharktech.net/backend/empty.php",
+    "dlUrl": "https://amsspeed.sharktech.net/backend/garbage.php",
+    "ulUrl": "https://amsspeed.sharktech.net/backend/empty.php",
+    "ipUrl": "https://amsspeed.sharktech.net/backend/getIP.php"
+  },
+  {
+    "id": 15,
+    "name": "Los Angeles, USA (Clouvider)",
+    "sponsor": "Clouvider",
+    "pingUrl": "https://la.speedtest.clouvider.net/backend/empty.php",
+    "dlUrl": "https://la.speedtest.clouvider.net/backend/garbage.php",
+    "ulUrl": "https://la.speedtest.clouvider.net/backend/empty.php",
+    "ipUrl": "https://la.speedtest.clouvider.net/backend/getIP.php"
+  },
+  {
+    "id": 16,
+    "name": "Chicago, USA",
+    "sponsor": "Sharktech",
+    "pingUrl": "https://chispeed.sharktech.net/empty.php",
+    "dlUrl": "https://chispeed.sharktech.net/garbage.php",
+    "ulUrl": "https://chispeed.sharktech.net/empty.php",
+    "ipUrl": "https://chispeed.sharktech.net/getIP.php"
+  }
+]

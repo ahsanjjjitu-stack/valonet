@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mint to cyan live arc. Same size as gauge_track. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/progress">
+        <shape
+            android:innerRadiusRatio="2.23"
+            android:shape="ring"
+            android:thickness="12dp"
+            android:useLevel="true">
+            <gradient
+                android:centerColor="@color/vn_cyan"
+                android:endColor="@color/vn_cyan"
+                android:startColor="@color/vn_mint"
+                android:type="sweep" />
+        </shape>
+    </item>
+</layer-list>

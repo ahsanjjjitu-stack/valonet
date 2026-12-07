@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Download/Upload card, normal state (transparent 1dp border so size never jumps) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/vn_card" />
+    <stroke
+        android:width="1dp"
+        android:color="@android:color/transparent" />
+    <corners android:radius="18dp" />
+</shape>
